@@ -1,3 +1,5 @@
+
+
 # 3D-Y86
 
 ## OverView
@@ -10,7 +12,7 @@ The core code(what simulates Y86 code) is provided by my friend Yixu Gao.
   
 ## How to Run It
 
-Download the 3D_Y86.zip, extract it, and run Y86_3D.exe in a Windows 64-bit system.
+Download the 3D_Y86.zip, extract it, and run Y86_3D.exe on a Windows 64-bit system.
 
 
 ## Demo
@@ -25,4 +27,3 @@ Download the 3D_Y86.zip, extract it, and run Y86_3D.exe in a Windows 64-bit syst
 
 
 ![image](https://github.com/chenkaiyu1997/3D-Y86/raw/master/4.PNG)
-
